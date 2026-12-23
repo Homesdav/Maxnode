@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/<your-username>/maxnode/main/image/maxnode.jpg" width="96" alt="MAXNODE logo">
+<img src="https://raw.githubusercontent.com/Homesdav/Maxnode/main/image/maxnode.jpg" width="96" alt="MAXNODE logo">
 </p>
 
 <h1 align="center">MAXNODE</h1>
