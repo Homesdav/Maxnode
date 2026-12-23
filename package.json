@@ -1,0 +1,16 @@
+{
+  "name": "maxnode",
+  "version": "0.2.0",
+  "description": "A terminal AI chat assistant that works on any device with Node.js — chat, write files, run commands, and install AI skills.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "maxnode": "src/index.js" },
+  "scripts": { "start": "node src/index.js" },
+  "files": ["src"],
+  "dependencies": {
+    "ink": "^5.2.1",
+    "ink-text-input": "^6.0.0",
+    "react": "^18.3.1"
+  },
+  "engines": { "node": ">=18" }
+}
